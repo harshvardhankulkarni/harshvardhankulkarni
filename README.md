@@ -33,10 +33,6 @@ These planned projects are separate from employer implementations and will use o
 
 Python · LLM APIs · Multi-agent orchestration · Model Context Protocol (MCP) · Retrieval-Augmented Generation (RAG) · REST APIs · User authentication · Workflow automation · Zoho Zia Agents · Zoho Catalyst · Solution architecture
 
-## Additional engineering and analytics
-
-[Curser](https://github.com/harshvardhankulkarni/Curser) · [Restaurant Recommendation System](https://github.com/harshvardhankulkarni/Restaurant-Recommendation-System) · [Customer Segmentation](https://github.com/harshvardhankulkarni/customer-segmentation) · [Sales Dashboard](https://github.com/harshvardhankulkarni/sales-dashboard)
-
 ## Education
 
 - MCA, D. Y. Patil Agriculture & Technical University, Kolhapur — 2026
