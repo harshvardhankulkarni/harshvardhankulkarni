@@ -1,96 +1,45 @@
-<!-- GSD -->
-<h2 align="center">Harshvardhan Kulkarni</h2>
-<p align="center">
-  Data & AI Professional &middot; Pune, India
-</p>
+# Harshvardhan Kulkarni
 
-<p align="center">
-  <a href="https://github.com/harshvardhankulkarni/harshvardhankulkarni">Profile Site</a>
-  &middot;
-  <a href="https://harshvardhankulkarni.github.io/data-analytics-portfolio/">Portfolio</a>
-  &middot;
-  <a href="https://harsh-data-analytics-portfolio.streamlit.app">Live Dashboard</a>
-  &middot;
-  <a href="https://www.linkedin.com/in/harshvardhan-kulkarni/">LinkedIn</a>
-  &middot;
-  <a href="mailto:harshkulkarni78@gmail.com">Email</a>
-</p>
+**Software Engineer | AI Agents & Automation | Python · MCP · RAG · REST APIs**
 
----
+Pune, India · [LinkedIn](https://www.linkedin.com/in/harshvardhan-kulkarni/)
 
-### About
+I design AI agent architectures, multi-agent workflows and API-driven business automation systems. At ITOTCloud Systems, I build integrations and AI solutions for internal teams and clients using Zoho Zia Agents, Zoho Catalyst and business APIs.
 
-Business solutions provider with a focus on data analysis, AI, and automation. 11 months of experience delivering measurable business impact across 25+ enterprise engagements at ITOTCloud.
+## Professional experience
 
-MCA candidate (expected July 2026, CGPA 8.78). Background in Python, SQL, statistical modeling, and interactive dashboards.
+- **AI-enabled conference room booking:** MCP integration with individual user authentication for room availability and reservations.
+- **AI support ticket response agent:** Agents retrieve historical resolutions and knowledge-base articles to generate issue-specific replies.
+- **Organizational policy and knowledge assistant:** Role-aware retrieval and responses for internal policies, processes and project knowledge.
 
-The portfolio now features immersive 3D data visualizations showcasing AI/ML workflows, data pipelines, and analytical capabilities in an interactive WebGL environment.
+## Featured public projects
 
----
+| Project | Focus |
+| --- | --- |
+| [Multi-Agent Travel Planner](https://github.com/harshvardhankulkarni/Multi-Agent-Travel-Planner) | Specialist agents for transportation, accommodation, activities and local insights coordinated by a master agent. |
+| [Multi-Document RAG Copilot](https://github.com/harshvardhankulkarni/multi-document-rag-copilot) | Document retrieval and AI-powered question answering. |
+| [AI Model Comparison](https://github.com/harshvardhankulkarni/ai-model-comparison) | Comparing AI model capabilities. |
+| [Zia Policy Agent Template](https://github.com/harshvardhankulkarni/zia-policy-agent-template) | Platform-specific policy agent template. |
 
-### Skills
+## Planned independent portfolio implementations
 
-**Core:** Python, SQL, Pandas, NumPy, Matplotlib, Seaborn, Plotly, Scikit-learn, Streamlit, Flask
+- Authenticated MCP conference room booking agent.
+- Multi-agent customer support automation platform.
+- Permission-aware enterprise knowledge assistant.
 
-**AI/ML:** LLM APIs, RAG systems, AI agents, LangGraph, prompt engineering, model evaluation
+These planned projects are separate from employer implementations and will use original code and synthetic data. They are not yet published as standalone implementations.
 
-**Integration:** Zoho Creator, Zoho CRM, Zoho Books, Zoho Projects, REST APIs, Deluge scripting, cross-app automation, third-party integration
+## Technical focus
 
-**Other:** Flask, Git, Jupyter, data cleaning, EDA, statistical analysis
+Python · LLM APIs · Multi-agent orchestration · Model Context Protocol (MCP) · Retrieval-Augmented Generation (RAG) · REST APIs · User authentication · Workflow automation · Zoho Zia Agents · Zoho Catalyst · Solution architecture
 
----
+## Additional engineering and analytics
 
-### 3D Data Analytics Showcase
+[Curser](https://github.com/harshvardhankulkarni/Curser) · [Restaurant Recommendation System](https://github.com/harshvardhankulkarni/Restaurant-Recommendation-System) · [Customer Segmentation](https://github.com/harshvardhankulkarni/customer-segmentation) · [Sales Dashboard](https://github.com/harshvardhankulkarni/sales-dashboard)
 
-Transform your data visualization experience with interactive 3D scene capabilities:
+## Education
 
-<div id="3d-skills-sphere" style="width: 100%; height: 400px; margin: 20px 0; border-radius: var(--radius); border: var(--border); background: rgba(0,0,0,0.3);">
-  <div style="display: flex; align-items: center; justify-content: center; height: 100%;">
-    <div style="text-align: center; color: var(--text-muted);">
-      <div style="font-size: 2em; margin-bottom: 10px;">🌐 Interactive 3D Skills Sphere</div>
-      <div style="font-size: 0.9em;">Visualize your skills in 3D space with proximity-based relationships</div>
-      <button onclick="initializeThreeJS()" style="margin-top: 20px; padding: 12px 32px; background: var(--gradient); color: white; border: none; border-radius: 50px; font-weight: 600; cursor: pointer; transition: all 0.3s;">Load 3D Experience</button>
-    </div>
-  </div>
-</div>
+- MCA, D. Y. Patil Agriculture & Technical University, Kolhapur — 2026
+- BCA, Bharati Vidyapeeth (Deemed to be University), Karad — 2024
 
-<div id="ai-pipeline-flow" style="width: 100%; height: 400px; margin: 20px 0; border-radius: var(--radius); border: var(--border); background: rgba(0,0,0,0.3);">
-  <div style="display: flex; align-items: center; justify-content: center; height: 100%;">
-    <div style="text-align: center; color: var(--text-muted);">
-      <div style="font-size: 2em; margin-bottom: 10px;">🔄 AI/ML Pipeline Flow</div>
-      <div style="font-size: 0.9em;">Interactive 3D visualization of AI/ML data processing workflows</div>
-      <button onclick="initializePipelineVisualization()" style="margin-top: 20px; padding: 12px 32px; background: var(--gradient2); color: white; border: none; border-radius: 50px; font-weight: 600; cursor: pointer; transition: all 0.3s;">Load Pipeline Viewer</button>
-    </div>
-  </div>
-</div>
-
-<div id="project-showcase" style="width: 100%; height: 400px; margin: 20px 0; border-radius: var(--radius); border: var(--border); background: rgba(0,0,0,0.3);">
-  <div style="display: flex; align-items: center; justify-content: center; height: 100%;">
-    <div style="text-align: center; color: var(--text-muted);">
-      <div style="font-size: 2em; margin-bottom: 10px;">🎯 Project Showcase</div>
-      <div style="font-size: 0.9em;">3D rotating project cards with interactive previews and live demo links</div>
-      <button onclick="initializeProjectShowcase()" style="margin-top: 20px; padding: 12px 32px; background: linear-gradient(135deg, #ff6b6b, #6c63ff); color: white; border: none; border-radius: 50px; font-weight: 600; cursor: pointer; transition: all 0.3s;">Load Project Showcase</button>
-    </div>
-  </div>
-</div>
-
----
-
-### Portfolio Projects (Demo)
-
-| Project | Description |
-|---------|-------------|
-| [Restaurant Recommendation System](https://harshvardhankulkarni.github.io/Restaurant-Recommendation-System/) | Flask web app using TF-IDF and cosine similarity on 3,200+ restaurants. |
-| [Customer Segmentation](https://harshvardhankulkarni.github.io/customer-segmentation/) | RFM analysis on 200 customers. 5 segments identified. 8.5% of customers drive 28% of revenue. |
-| [Sales Trend Analysis](https://harshvardhankulkarni.github.io/sales-trend-analysis/) | 180-day time series with rolling averages and day-of-week patterns. |
-| [Data Cleaning Automation](https://harshvardhankulkarni.github.io/data-cleaning-automation/) | End-to-end pipeline fixing 31 data quality issues across 150 records. |
-| [Sales Dashboard](https://harsh-data-analytics-portfolio.streamlit.app) | Interactive Streamlit dashboard with KPI cards and Plotly charts. Deployed live. |
-| [Social Media Usage Analysis](https://harshvardhankulkarni.github.io/social-media-usage-analysis/) | 500 users across 7 platforms. Instagram leads at 30% share. |
-| [AI Model Comparison](https://harshvardhankulkarni.github.io/ai-model-comparison/) | 10 LLMs compared on benchmarks, cost, and speed. Paid vs free alternatives. |
-| [AI Solution Recommender](https://harshvardhankulkarni.github.io/ai-solution-recommender/) | Decision engine matching AI models to business use cases. |
-
----
-
-<p align="center">
-  <a href="https://harshvardhankulkarni.github.io/data-analytics-portfolio/">Full Portfolio &rarr;</a>
-</p>
+Open to AI Agent Engineering, Generative AI and AI Automation opportunities.
