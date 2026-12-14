@@ -10,13 +10,14 @@
   <meta property="og:description" content="Explore AI agents, document search and automation projects by Harshvardhan Kulkarni in Pune, India.">
   <title>Harshvardhan Kulkarni | Software Engineer</title>
   <meta name="description" content="Harshvardhan Kulkarni, software engineer in Pune building AI agents, document search and business automation.">
+  <link rel="preload" href="portfolio/manrope.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="icon" href="favicon.svg"><link rel="stylesheet" href="portfolio/styles.css">
   <script defer src="portfolio/portfolio.js"></script>
 </head>
 <body id="top">
 <header class="wrap">
   <a class="logo" href="#top" aria-label="Harshvardhan Kulkarni home">HK<span>.</span></a>
-  <nav><a href="#projects">Work</a><a href="#experience">Experience</a><a href="#about">About</a></nav>
+  <nav><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#about">About</a></nav>
   <div class="tools">
     <button hidden id="theme" aria-label="Toggle dark mode" aria-pressed="false">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 13A9 9 0 1 1 11 3a8 8 0 0 0 10 10Z"/></svg>
@@ -25,44 +26,82 @@
   </div>
 </header>
 <main>
-  <section class="wrap intro" aria-label="Introduction">
-    <div class="copy">
-      <div class="role">Software Engineer</div>
-      <h1>Harshvardhan<br><em>Kulkarni.</em></h1>
-      <p>I build AI agents and automation tools that connect business apps, search documents, and handle everyday workflows.</p>
+  <section class="hero" aria-label="Introduction">
+    <img class="landscape" src="portfolio/ghats-1200.webp" srcset="portfolio/ghats-640.webp 640w, portfolio/ghats-1200.webp 1200w" sizes="(max-width: 740px) 100vw, 68vw" width="1200" height="800" fetchpriority="high" alt="">
+    <div class="wrap">
+      <div class="status">Open to work</div>
+      <h1>Harshvardhan<br><span class="surname"> Kulkarni</span><span>.</span></h1>
+      <p>Software engineer building <strong>AI agents</strong> and <strong>automation tools</strong> that connect business apps and search documents.</p>
       <div class="actions">
-        <a class="pill primary" href="#projects">View work <span>↓</span></a>
-        <a href="https://github.com/harshvardhankulkarni">GitHub <span>↗</span></a>
+        <a class="pill primary" href="#projects">View projects <span>↓</span></a>
+        <a class="pill secondary" href="portfolio/Harshvardhan-Kulkarni.pdf" download>Résumé <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v13m-5-5 5 5 5-5M3 15v6h18v-6"/></svg></a>
+      </div>
+      <div class="meta">
+        <a href="https://github.com/harshvardhankulkarni">GitHub ↗</a>
+        <a href="https://www.linkedin.com/in/harshvardhan-kulkarni/">LinkedIn ↗</a>
+        <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="2.7"/></svg>Pune, India</span>
       </div>
     </div>
-    <figure hidden>
-      <canvas tabindex="0" role="img" aria-label="Rotating line sculpture. Drag horizontally or use left and right arrows to rotate."></canvas>
-      <figcaption><button id="play" aria-label="Pause animation">Ⅱ</button>Drag to rotate</figcaption>
-    </figure>
-    <div class="local"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></svg>Pune, India <time></time></div>
   </section>
   <section class="wrap block" id="projects">
-    <h2>Selected work<span>.</span></h2>
+    <div class="heading">
+    <h2>Selected projects<span>.</span></h2>
     <div class="filters" hidden aria-label="Filter projects" role="group">
       <button aria-pressed="true">All</button><button aria-pressed="false">AI agents</button><button aria-pressed="false">RAG</button><button aria-pressed="false">Analytics</button>
     </div>
-    <div id="results" aria-live="polite">
-      <details data-area="AI agents">
-        <summary><span>01</span>Multi-Agent Travel Planner<small>Python · LangGraph</small></summary>
-        <p>Describe a trip in chat. Four agents research transport, stays, activities and local tips in parallel. A final check catches timing and budget conflicts before you review the itinerary.</p>
-        <a href="https://github.com/harshvardhankulkarni/Multi-Agent-Travel-Planner">Explore travel planner ↗</a>
-      </details>
-      <details data-area="RAG">
-        <summary><span>02</span>Multi-Document RAG Copilot<small>ChromaDB · RAGAS</small></summary>
-        <p>Ask a question across 16 public-domain books. The copilot combines keyword and vector search, then cites the passages behind its answer. An evaluation suite checks relevance and faithfulness.</p>
-        <a href="https://github.com/harshvardhankulkarni/multi-document-rag-copilot">Explore copilot ↗</a>
-      </details>
-      <details data-area="Analytics">
-        <summary><span>03</span>Sales Analytics Dashboard<small>Streamlit · Plotly</small></summary>
-        <p>Compare daily sales against seven-day and monthly trends, then export the underlying records. The demo uses synthetic data.</p>
-        <a href="https://github.com/harshvardhankulkarni/sales-dashboard">Explore dashboard ↗</a>
-      </details>
     </div>
+    <div id="filter-status" class="sr-only" role="status"></div>
+    <div class="grid">
+      <article data-area="AI agents">
+        <a href="https://github.com/harshvardhankulkarni/Multi-Agent-Travel-Planner">
+          <div class="visual travel" aria-hidden="true">
+            <svg viewBox="0 0 360 176">
+              <path fill="none" stroke="#92512C" stroke-width="1.6" stroke-dasharray="5 5" d="M-4 139Q55 58 122 112T222 66C197 12 125 71 189 84S309 12 378 26"/>
+              <path transform="translate(261 65) rotate(-29)" fill="#19252C" d="M-39-12h6l12 8h12l-15-30h9L8-5h22q17 5 0 10H8l-23 29h-9L-9 4h-12l-12 8h-6l6-12Z"/>
+              <path fill="#92512C" d="M82 98Q43 58 82 51Q121 58 82 98"/><circle cx="82" cy="70" r="7" fill="#F5F0E9"/>
+            </svg>
+          </div>
+          <h3>Multi-Agent Travel Planner <span>↗</span></h3>
+        </a>
+        <p>Four agents plan a trip together. A final check flags schedule conflicts and over-budget choices before you review the itinerary.</p>
+        <small>Python · FastAPI · LangGraph</small>
+      </article>
+      <article data-area="RAG">
+        <a href="https://github.com/harshvardhankulkarni/multi-document-rag-copilot">
+          <div class="visual docs" aria-hidden="true">
+            <svg viewBox="0 0 360 176">
+              <rect transform="rotate(-13 165 94)" fill="#C47745" x="107" y="37" rx="6" width="94" height="111"/>
+              <rect x="125" y="31" width="96" height="116" rx="6" fill="#E8BD97"/>
+              <g transform="rotate(10 184 88)">
+                <rect x="137" y="29" width="95" height="116" rx="6" fill="#F5F0E9"/>
+                <path d="M151 48h31" stroke="#92512C" stroke-width="6"/>
+                <path d="M151 65h66m-66 12h57m-57 12h64m-64 12h66m-66 12h45" stroke="#625C55" stroke-width="3"/>
+              </g>
+              <path d="m231 112 24 25" stroke="#E8BD97" stroke-width="10" stroke-linecap="round"/>
+              <circle cx="211" cy="92" r="29" fill="#FFF" fill-opacity=".78" stroke="#C47745" stroke-width="7"/>
+              <path d="M196 92h29" stroke="#92512C" stroke-width="5"/>
+            </svg>
+          </div>
+          <h3>Multi-Document RAG Copilot <span>↗</span></h3>
+        </a>
+        <p>Ask a question across 16 books and trace the answer back to the source. Hybrid search combines keyword and vector results.</p>
+        <small>ChromaDB · BM25 · RAGAS</small>
+      </article>
+      <article data-area="Analytics">
+        <a href="https://github.com/harshvardhankulkarni/sales-dashboard">
+          <div class="visual chart" aria-hidden="true">
+            <svg viewBox="0 0 360 176">
+              <path d="M85 144V96h22v48zm40 0V78h22v66zm40 0V93h22v51zm40 0V65h22v79zm40 0V47h22v97z" fill="#26363F"/>
+              <path d="M80 81l56-30 40 17 42-27 52-18m-21-7 21 7-9 21" fill="none" stroke="#92512C" stroke-width="4" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <h3>Sales Analytics Dashboard <span>↗</span></h3>
+        </a>
+        <p>Compare daily sales with weekly and monthly trends. Explore the charts and export the underlying synthetic data.</p>
+        <small>Python · Streamlit · Plotly</small>
+      </article>
+    </div>
+    <a class="more" href="https://github.com/harshvardhankulkarni?tab=repositories">More on GitHub ↗</a>
   </section>
   <section class="wrap block split" id="experience">
     <h2>Experience<span>.</span></h2>
@@ -75,12 +114,12 @@
     <h2>About me<span>.</span></h2>
     <div><p>I'm Harshvardhan, a software engineer based in Pune. My work starts with the steps people repeat every day, from finding a support answer to booking a room.</p>
     <p class="now">My current focus is connecting AI agents to business apps while respecting each user’s permissions.</p>
-    <h3>Education</h3><p>MCA, D. Y. Patil Agriculture and Technical University, Kolhapur (2024 to 2026)<br>BCA, Bharati Vidyapeeth, Karad (2021 to 2024)</p><h3>Skills</h3><p>Python, REST APIs, MCP, retrieval-augmented generation, multi-agent workflows and business automation.</p><button hidden id="resume" class="pill">Print résumé or save PDF</button></div>
+    <h3>Education</h3><p>MCA, D. Y. Patil Agriculture and Technical University, Kolhapur (2024 to 2026)<br>BCA, Bharati Vidyapeeth, Karad (2021 to 2024)</p><h3>Skills</h3><p>Python, REST APIs, MCP, retrieval-augmented generation, multi-agent workflows and business automation.</p><a class="more" href="portfolio/Harshvardhan-Kulkarni.pdf" download>Download résumé ↓</a></div>
   </section>
 </main>
 <footer id="contact"><div class="wrap">
   <h2>Let's talk<span>.</span></h2><p>Get in touch about engineering roles, freelance projects or collaborations.</p>
-  <div class="actions"><a class="pill primary" href="https://www.linkedin.com/in/harshvardhan-kulkarni/">LinkedIn <span>↗</span></a>
+  <div class="actions"><a class="pill primary" href="https://www.linkedin.com/in/harshvardhan-kulkarni/">Message on LinkedIn <span>↗</span></a>
   <a href="#top">Back to top ↑</a></div>
 </div></footer>
 </body>

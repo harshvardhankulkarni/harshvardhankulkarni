@@ -41,4 +41,4 @@ I’m exploring how agents can use business APIs with individual user permission
 - **MCA** · D. Y. Patil Agriculture and Technical University, Kolhapur · 2024 to 2026
 - **BCA** · Bharati Vidyapeeth (Deemed to be University), Karad · 2021 to 2024
 
-[View my work](https://harshvardhankulkarni.github.io/harshvardhankulkarni/#projects) · [Print or save my résumé from the About section](https://harshvardhankulkarni.github.io/harshvardhankulkarni/#about)
+[View my work](https://harshvardhankulkarni.github.io/harshvardhankulkarni/#projects) · [Download my résumé (PDF)](https://harshvardhankulkarni.github.io/harshvardhankulkarni/portfolio/Harshvardhan-Kulkarni.pdf)
