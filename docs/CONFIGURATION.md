@@ -1,3 +1,5 @@
+﻿> Historical documentation for the previous analytics site. See [the current portfolio guide](./README.md) for the live site.
+
 <!-- GSD -->
 # Configuration - 3D Data Analytics Portfolio
 

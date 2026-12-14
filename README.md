@@ -1,41 +1,44 @@
-# Harshvardhan Kulkarni
+﻿# Harshvardhan Kulkarni
 
-**Software Engineer | AI Agents & Automation | Python · MCP · RAG · REST APIs**
+**Software Engineer · AI agents and business automation · Pune, India**
 
-Pune, India · [LinkedIn](https://www.linkedin.com/in/harshvardhan-kulkarni/)
+[Visit my portfolio](https://harshvardhankulkarni.github.io/harshvardhankulkarni/) · [Connect on LinkedIn](https://www.linkedin.com/in/harshvardhan-kulkarni/)
 
-I design AI agent architectures, multi-agent workflows and API-driven business automation systems. At ITOTCloud Systems, I build integrations and AI solutions for internal teams and clients using Zoho Zia Agents, Zoho Catalyst and business APIs.
+I build tools that help teams find answers in company documents, respond to support tickets and coordinate work across business apps. I’m open to engineering roles, freelance projects and collaborations in AI and automation.
 
-## Professional experience
+## Experience
 
-- **AI-enabled conference room booking:** MCP integration with individual user authentication for room availability and reservations.
-- **AI support ticket response agent:** Agents retrieve historical resolutions and knowledge-base articles to generate issue-specific replies.
-- **Organizational policy and knowledge assistant:** Role-aware retrieval and responses for internal policies, processes and project knowledge.
+**Software Engineer at ITOTCloud Systems Pvt. Ltd.** · July 2025 to present
 
-## Featured public projects
+I work with clients and internal teams to turn routine tasks into automated workflows. Three examples from my work are listed below.
 
-| Project | Focus |
+- **Room booking.** I connected an AI agent to a Model Context Protocol (MCP) server so users can check availability and reserve rooms with their own credentials.
+- **Customer support.** I deployed a workflow that searches resolved tickets and help articles before drafting a reply for a new issue.
+- **Internal policy search.** I built a retrieval-augmented generation (RAG) assistant that checks employee roles before retrieving policies and project information.
+
+## Public projects
+
+| Project | What it does |
 | --- | --- |
-| [Multi-Agent Travel Planner](https://github.com/harshvardhankulkarni/Multi-Agent-Travel-Planner) | Specialist agents for transportation, accommodation, activities and local insights coordinated by a master agent. |
-| [Multi-Document RAG Copilot](https://github.com/harshvardhankulkarni/multi-document-rag-copilot) | Document retrieval and AI-powered question answering. |
-| [AI Model Comparison](https://github.com/harshvardhankulkarni/ai-model-comparison) | Comparing AI model capabilities. |
-| [Zia Policy Agent Template](https://github.com/harshvardhankulkarni/zia-policy-agent-template) | Platform-specific policy agent template. |
+| [Multi-Agent Travel Planner](https://github.com/harshvardhankulkarni/Multi-Agent-Travel-Planner) | Coordinates four agents to plan a trip and checks the itinerary against time and budget constraints. |
+| [Multi-Document RAG Copilot](https://github.com/harshvardhankulkarni/multi-document-rag-copilot) | Answers questions across 16 books with citations and evaluates the answers using RAGAS. |
+| [Sales Analytics Dashboard](https://github.com/harshvardhankulkarni/sales-dashboard) | Uses synthetic sales data to show daily trends and rolling averages in Streamlit and Plotly. |
+| [AI Model Comparison](https://github.com/harshvardhankulkarni/ai-model-comparison) | Compares AI model capabilities. |
+| [Zia Policy Agent Template](https://github.com/harshvardhankulkarni/zia-policy-agent-template) | Provides a starting point for a policy assistant in Zoho Zia. |
 
-## Planned independent portfolio implementations
+## Current focus
 
-- Authenticated MCP conference room booking agent.
-- Multi-agent customer support automation platform.
-- Permission-aware enterprise knowledge assistant.
+I’m exploring how agents can use business APIs with individual user permissions. I plan to build independent examples of room booking, support automation and policy search using original code and synthetic data.
 
-These planned projects are separate from employer implementations and will use original code and synthetic data. They are not yet published as standalone implementations.
+## Tools and skills
 
-## Technical focus
-
-Python · LLM APIs · Multi-agent orchestration · Model Context Protocol (MCP) · Retrieval-Augmented Generation (RAG) · REST APIs · User authentication · Workflow automation · Zoho Zia Agents · Zoho Catalyst · Solution architecture
+- **AI and search** · LangGraph, LLM APIs, MCP, hybrid search, ChromaDB and RAGAS
+- **Application development** · Python, FastAPI, Pydantic, REST APIs and user authentication
+- **Automation** · Zoho Zia Agents, Zoho Catalyst, workflow design and application integration
 
 ## Education
 
-- MCA, D. Y. Patil Agriculture & Technical University, Kolhapur — 2026
-- BCA, Bharati Vidyapeeth (Deemed to be University), Karad — 2024
+- **MCA** · D. Y. Patil Agriculture and Technical University, Kolhapur · 2024 to 2026
+- **BCA** · Bharati Vidyapeeth (Deemed to be University), Karad · 2021 to 2024
 
-Open to AI Agent Engineering, Generative AI and AI Automation opportunities.
+[View my work](https://harshvardhankulkarni.github.io/harshvardhankulkarni/#projects) · [Print or save my résumé from the About section](https://harshvardhankulkarni.github.io/harshvardhankulkarni/#about)
