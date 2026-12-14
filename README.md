@@ -10,7 +10,7 @@ I build tools that help teams find answers in company documents, respond to supp
 
 **Software Engineer at ITOTCloud Systems Pvt. Ltd.** · July 2025 to present
 
-I work with clients and internal teams to turn routine tasks into automated workflows. Three examples from my work are listed below.
+I work with clients and internal teams to turn routine tasks into automated workflows. Explore [three deployed projects and a sales agent concept](https://harshvardhankulkarni.github.io/harshvardhankulkarni/#projects).
 
 - **Room booking.** I connected an AI agent to a Model Context Protocol (MCP) server so users can check availability and reserve rooms with their own credentials.
 - **Customer support.** I deployed a workflow that searches resolved tickets and help articles before drafting a reply for a new issue.
@@ -28,7 +28,7 @@ I work with clients and internal teams to turn routine tasks into automated work
 
 ## Current focus
 
-I’m exploring how agents can use business APIs with individual user permissions. I plan to build independent examples of room booking, support automation and policy search using original code and synthetic data.
+I’m exploring how agents can use business APIs with individual user permissions. My AI sales agent concept starts with tracking incoming leads and scheduling follow-ups in a CRM. I plan to build independent examples of room booking, support automation and policy search using original code and synthetic data.
 
 ## Tools and skills
 

@@ -45,69 +45,86 @@
   </section>
   <section class="wrap block" id="projects">
     <div class="heading">
-    <h2>Selected projects<span>.</span></h2>
-    <div class="filters" hidden aria-label="Filter projects" role="group">
-      <button aria-pressed="true">All</button><button aria-pressed="false">AI agents</button><button aria-pressed="false">RAG</button><button aria-pressed="false">Analytics</button>
-    </div>
+      <h2>Selected projects<span>.</span></h2>
+      <div class="filters" hidden aria-label="Filter selected projects" role="group">
+        <button aria-pressed="true">All</button><button aria-pressed="false">Deployed</button><button aria-pressed="false">Concept</button>
+      </div>
     </div>
     <div id="filter-status" class="sr-only" role="status"></div>
     <div class="grid">
-      <article data-area="AI agents">
-        <a href="https://github.com/harshvardhankulkarni/Multi-Agent-Travel-Planner">
-          <div class="visual travel" aria-hidden="true">
-            <svg viewBox="0 0 360 176">
-              <path fill="none" stroke="#92512C" stroke-width="1.6" stroke-dasharray="5 5" d="M-4 139Q55 58 122 112T222 66C197 12 125 71 189 84S309 12 378 26"/>
-              <path transform="translate(261 65) rotate(-29)" fill="#19252C" d="M-39-12h6l12 8h12l-15-30h9L8-5h22q17 5 0 10H8l-23 29h-9L-9 4h-12l-12 8h-6l6-12Z"/>
-              <path fill="#92512C" d="M82 98Q43 58 82 51Q121 58 82 98"/><circle cx="82" cy="70" r="7" fill="#F5F0E9"/>
-            </svg>
-          </div>
-          <h3>Multi-Agent Travel Planner <span>↗</span></h3>
-        </a>
-        <p>Four agents plan a trip together. A final check flags schedule conflicts and over-budget choices before you review the itinerary.</p>
-        <small>Python · FastAPI · LangGraph</small>
+      <article data-area="Deployed">
+        <div class="visual travel" aria-hidden="true">
+          <svg viewBox="0 0 320 166">
+            <path fill="#19252C" d="M84 25h133q12 0 12 12v54q0 12-12 12H117l-31 20v-20q-14 0-14-12V37q0-12 12-12Z"/>
+            <path stroke="#F5F0E9" stroke-width="5" stroke-linecap="round" d="M96 49h104M96 65h68M96 81h42"/>
+            <path fill="#F5F0E9" d="M155 80h85q9 0 9 9v37q0 9-9 9h-3v14l-23-14h-59q-9 0-9-9V89q0-9 9-9"/>
+            <path fill="#92512C" d="M184 90l-21 17 21 17v-10q28-1 45 10-7-25-45-25Z"/>
+          </svg>
+        </div>
+        <small>Deployed · Customer support</small>
+        <h3>AI Ticket Reply Agent</h3>
+        <p>Support staff get a draft reply based on how similar tickets were resolved and what the help articles recommend.</p>
+        <details><summary>How it works</summary><p>I built two searches, one for past resolutions and one for knowledge base articles. The agent combines the results into a reply specific to the current issue.</p></details>
       </article>
-      <article data-area="RAG">
-        <a href="https://github.com/harshvardhankulkarni/multi-document-rag-copilot">
-          <div class="visual docs" aria-hidden="true">
-            <svg viewBox="0 0 360 176">
-              <rect transform="rotate(-13 165 94)" fill="#C47745" x="107" y="37" rx="6" width="94" height="111"/>
-              <rect x="125" y="31" width="96" height="116" rx="6" fill="#E8BD97"/>
-              <g transform="rotate(10 184 88)">
-                <rect x="137" y="29" width="95" height="116" rx="6" fill="#F5F0E9"/>
-                <path d="M151 48h31" stroke="#92512C" stroke-width="6"/>
-                <path d="M151 65h66m-66 12h57m-57 12h64m-64 12h66m-66 12h45" stroke="#625C55" stroke-width="3"/>
-              </g>
-              <path d="m231 112 24 25" stroke="#E8BD97" stroke-width="10" stroke-linecap="round"/>
-              <circle cx="211" cy="92" r="29" fill="#FFF" fill-opacity=".78" stroke="#C47745" stroke-width="7"/>
-              <path d="M196 92h29" stroke="#92512C" stroke-width="5"/>
-            </svg>
-          </div>
-          <h3>Multi-Document RAG Copilot <span>↗</span></h3>
-        </a>
-        <p>Ask a question across 16 books and trace the answer back to the source. Hybrid search combines keyword and vector results.</p>
-        <small>ChromaDB · BM25 · RAGAS</small>
+      <article data-area="Deployed">
+        <div class="visual docs" aria-hidden="true">
+          <svg viewBox="0 0 320 166">
+            <rect x="86" y="27" width="140" height="111" rx="10" fill="#F5F0E9"/>
+            <path d="M86 59V37q0-10 10-10h120q10 0 10 10v22Z" fill="#C47745"/>
+            <path d="M115 20v17m82-17v17" stroke="#E8BD97" stroke-width="8" stroke-linecap="round"/>
+            <path d="M104 77h100m-100 19h100m-100 19h64" stroke="#26363F" stroke-dasharray="14 14" stroke-width="9"/>
+            <circle cx="213" cy="115" r="32" fill="#E8BD97"/>
+            <path d="m197 114 11 11 21-22" fill="none" stroke="#19252C" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <small>Deployed · Workplace tools</small>
+        <h3>AI Conference Room Booking Agent</h3>
+        <p>Staff and clients can ask which rooms are free and reserve one in the same conversation, using their own accounts.</p>
+        <details><summary>How it works</summary><p>I connected the agent to the booking system through MCP. The agent interprets the request. The booking system checks availability and creates the reservation under the authenticated user’s identity.</p></details>
       </article>
-      <article data-area="Analytics">
-        <a href="https://github.com/harshvardhankulkarni/sales-dashboard">
-          <div class="visual chart" aria-hidden="true">
-            <svg viewBox="0 0 360 176">
-              <path d="M85 144V96h22v48zm40 0V78h22v66zm40 0V93h22v51zm40 0V65h22v79zm40 0V47h22v97z" fill="#26363F"/>
-              <path d="M80 81l56-30 40 17 42-27 52-18m-21-7 21 7-9 21" fill="none" stroke="#92512C" stroke-width="4" stroke-linejoin="round"/>
-            </svg>
-          </div>
-          <h3>Sales Analytics Dashboard <span>↗</span></h3>
-        </a>
-        <p>Compare daily sales with weekly and monthly trends. Explore the charts and export the underlying synthetic data.</p>
-        <small>Python · Streamlit · Plotly</small>
+      <article data-area="Deployed">
+        <div class="visual policy" aria-hidden="true">
+          <svg viewBox="0 0 320 166">
+            <rect transform="rotate(-12 150 90)" x="97" y="27" width="100" height="111" rx="6" fill="#C47745"/>
+            <rect x="114" y="24" width="100" height="116" rx="6" fill="#F5F0E9"/>
+            <path d="M129 45h36" stroke="#92512C" stroke-width="6"/>
+            <path d="M129 61h69m-69 12h55m-55 12h64m-64 12h66m-66 12h32" stroke="#625C55" stroke-width="3"/>
+            <path d="M209 67q14 11 34 12v18q0 34-34 49-34-15-34-49V79q20-1 34-12Z" fill="#19252C"/>
+            <rect x="195" y="101" width="28" height="21" rx="4" fill="#E8BD97"/>
+            <path d="M201 104V96a8 8 0 1 1 16 0v8" fill="none" stroke="#E8BD97" stroke-width="4"/>
+          </svg>
+        </div>
+        <small>Deployed · Internal search</small>
+        <h3>Organizational Policy &amp; Knowledge Assistant</h3>
+        <p>Employees can ask about policies, processes and projects. The assistant uses only information available to their role.</p>
+        <details><summary>How it works</summary><p>I built a retrieval-augmented assistant that checks the employee’s role and profile before searching internal documents. It uses the retrieved passages to answer the question.</p></details>
+      </article>
+      <article data-area="Concept">
+        <div class="visual chart" aria-hidden="true">
+          <svg viewBox="0 0 320 166">
+            <path d="M76 136V96h22v40zm37 0V78h22v58zm37 0V93h22v43zm37 0V65h22v71zm37 0V47h22v89z" fill="#26363F"/>
+            <path d="M72 81l52-30 37 17 37-27 50-18m-21-7 21 7-9 21" fill="none" stroke="#92512C" stroke-width="4" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <small>Concept · Sales automation</small>
+        <h3>AI Sales Agent</h3>
+        <p>The goal is to give sales teams a clear next step for each incoming lead, from the first inquiry to a scheduled follow-up.</p>
+        <details><summary>Planned workflow</summary><p>I plan to start with one inbound lead, record it in the CRM and schedule a follow-up. Later steps would include meeting coordination and reporting.</p></details>
       </article>
     </div>
-    <a class="more" href="https://github.com/harshvardhankulkarni?tab=repositories">More on GitHub ↗</a>
+    <aside aria-label="Public code" class="repositories">
+      <strong>Public code</strong>
+      <a href="https://github.com/harshvardhankulkarni/Multi-Agent-Travel-Planner">Travel Planner ↗</a>
+      <a href="https://github.com/harshvardhankulkarni/multi-document-rag-copilot">RAG Copilot ↗</a>
+      <a href="https://github.com/harshvardhankulkarni/sales-dashboard">Sales Dashboard ↗</a>
+      <a href="https://github.com/harshvardhankulkarni?tab=repositories">All repositories ↗</a>
+    </aside>
   </section>
   <section class="wrap block split" id="experience">
     <h2>Experience<span>.</span></h2>
     <div><h3>Software Engineer, ITOTCloud Systems Pvt. Ltd.</h3><small>July 2025 to present</small>
       <p>I build AI tools and integrations for internal teams and clients using Zoho Zia Agents, Zoho Catalyst and business APIs.</p>
-      <ul><li>Conference room booking through authenticated MCP tools</li><li>Support replies based on past resolutions and help articles</li><li>Policy search tailored to each employee’s access</li></ul>
+      <p>I work with clients to map the steps in a process, decide which actions an agent can take and connect those actions to the right user account.</p>
     </div>
   </section>
   <section class="wrap block split" id="about">

@@ -66,17 +66,27 @@ h2 {font-size:clamp(36px,3.65vw,60px); letter-spacing:-.045em; line-height:1.12;
 .filters button {padding:9px 17px; border-radius:50px}
 .filters [aria-pressed=true] {background:var(--ink); color:var(--paper)}
 .sr-only {position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%)}
-.grid {display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:26px}
+.grid {display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:22px}
 article {display:flex; flex-direction:column}
-article a {display:block}
+.policy {background:repeating-linear-gradient(120deg,transparent 0 14px,#92512c14 14px 15px),#e0d6ca}
+article small {margin:18px 0 10px; font-size:13px; color:var(--accent)}
+article details {margin-top:auto; border-top:1px solid var(--line)}
+summary {display:flex; justify-content:space-between; align-items:center; padding:12px 0; font-size:15px; font-weight:750; cursor:pointer; list-style:none}
+summary::-webkit-details-marker {display:none}
+summary:after {content:"+"; font-size:20px; color:var(--accent)}
+[open] summary:after {content:"−"}
+details p {font-size:15px}
+.repositories {display:flex; flex-wrap:wrap; align-items:center; gap:16px 32px; margin-top:28px; padding-top:26px; border-top:1px solid var(--line)}
+.repositories a {font-weight:700; font-size:15px; color:var(--accent)}
+.repositories a:hover {text-decoration:underline}
 .visual {border-radius:16px; overflow:hidden}
 .visual svg {display:block; width:100%; transition:transform .35s ease-out}
 .travel {background:repeating-radial-gradient(ellipse at 15% 115%,transparent 0 12px,#92512c20 13px 14px),#e8bd97}
 .docs {background:radial-gradient(#f5f0e92b 1px,transparent 1px) 0 0/16px 16px,#26363f}
 .chart {background:linear-gradient(#625c5517 1px,transparent 1px),linear-gradient(90deg,#625c5517 1px,transparent 1px),#e0d6ca; background-size:22px 22px}
 h3 {font-size:clamp(20px,1.56vw,26px); line-height:1.3; letter-spacing:-.035em; font-weight:800}
-article h3 {display:flex; justify-content:space-between; gap:8px; margin:20px 0 10px}
-article h3 span,.more {color:var(--accent)}
+article h3 {font-size:clamp(20px,1.55vw,24px); margin-bottom:10px; min-height:2.6em}
+.more {color:var(--accent)}
 article p,.split p,li {color:var(--text)}
 article p {margin-bottom:16px}
 small {margin-top:auto; font-size:14px; font-weight:700}
@@ -97,19 +107,21 @@ footer .actions {gap:28px; flex-wrap:wrap}
   .pill:hover {background:var(--accent); color:var(--surface); transform:translateY(-2px)}
   .primary:hover {background:var(--ink); color:var(--paper)}
   footer a:not(.pill):hover {color:#e8bd97}
-  article a:hover svg {transform:scale(1.055)}
+  article:hover svg {transform:scale(1.045)}
+  summary:hover {color:var(--accent)}
   .pill:hover span {transform:translate(2px,-2px)}
   .primary:hover span {transform:translateY(3px)}
 }
 .pill:active,button:active {transform:scale(.97)}
 @media(prefers-reduced-motion:no-preference) {
   @keyframes appear {from{opacity:0;transform:translateY(6px)}}
-  .grid:has([hidden]) article {animation:appear .22s ease-out}
+  .grid:has([hidden]) article,details[open] p {animation:appear .22s ease-out}
 }
 @media(prefers-reduced-motion:reduce) {
   html {scroll-behavior:auto}
   * {transition:none!important}
 }
+@media(max-width:1150px) { .grid {grid-template-columns:repeat(2,minmax(0,1fr))} }
 @media(max-width:1000px) {
   .wrap {width:90%}
   .grid {gap:18px}
@@ -134,6 +146,8 @@ footer .actions {gap:28px; flex-wrap:wrap}
   .block,footer {padding:42px 0}
   .grid,.split {grid-template-columns:1fr; gap:34px}
   .grid {max-width:520px}
+  article h3 {min-height:0}
+  .repositories {flex-direction:column; align-items:start}
   .filters {flex-wrap:wrap; gap:2px}
   .filters button {padding:9px 11px}
   .split p,.split li,footer p {font-size:16px}
@@ -150,7 +164,7 @@ footer .actions {gap:28px; flex-wrap:wrap}
   * {animation:none!important}
   body {font-size:10pt; line-height:1.45}
   .wrap {width:auto}
-  header,.landscape,.actions,.filters,.more,.visual,h3 span,h2 span,h1 span,.status,.meta svg,.now,footer {display:none}
+  header,.landscape,.actions,.filters,.more,.visual,.repositories,details,article small,h3 span,h2 span,h1 span,.status,.meta svg,.now,footer {display:none}
   .hero {position:static; isolation:auto; overflow:visible}
   .hero,.grid,.split,.grid article[hidden] {display:block!important; max-width:none}
   .hero .wrap {padding:0}
@@ -166,6 +180,8 @@ footer .actions {gap:28px; flex-wrap:wrap}
   h2 {font-size:15pt; color:#92512c}
   .heading {margin:0}
   .split h3,article h3 {font-size:11pt; margin:6pt 0 2pt}
+  article h3 {min-height:0}
+  article[data-area="Concept"] h3:after {content:" (concept)"}
   article p {margin:0}
   small {font-size:9pt; color:#625c55}
   ul {margin-top:5pt}
