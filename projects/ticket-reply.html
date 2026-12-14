@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI Ticket Reply Agent | Harshvardhan Kulkarni</title>
+  <meta name="description" content="Support staff get a draft reply based on how similar tickets were resolved and what the help articles recommend.">
+  <link rel="canonical" href="https://harshvardhankulkarni.github.io/harshvardhankulkarni/projects/ticket-reply.html">
+  <link rel="icon" href="../favicon.svg">
+  <link rel="stylesheet" href="../portfolio/styles.css">
+  <script defer src="../portfolio/portfolio.js"></script>
+</head>
+<body class="case">
+<header class="wrap">
+  <a class="logo" href="../index.html" aria-label="Harshvardhan Kulkarni home">HK<span>.</span></a>
+  <div class="tools">
+    <button hidden id="theme" aria-label="Toggle dark mode" aria-pressed="false">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 13A9 9 0 1 1 11 3a8 8 0 0 0 10 10Z"/></svg>
+    </button>
+    <a class="pill" href="../index.html#projects">← All projects</a>
+  </div>
+</header>
+<main class="wrap">
+  <div class="case-body">
+    <div>
+      <div class="status">Deployed · Customer support</div>
+      <h1>AI Ticket Reply Agent<span>.</span></h1>
+      <p class="lead">Support staff get a draft reply based on how similar tickets were resolved and what the help articles recommend.</p>
+
+      <h2>Why I built it</h2>
+      <p>A support specialist might find a fix in a closed ticket and the steps to explain it in a separate help article. I built this agent to bring both sources together while the specialist is working on the new ticket.</p>
+      <h2>How it works</h2>
+      <p>I built two searches. One finds similar tickets and their resolutions. The other looks for guidance in the knowledge base. The agent uses the issue and the retrieved material to draft a response for the support team.</p>
+      <h2>Example scenario</h2>
+      <p>A customer cannot sign in after a password reset. The agent looks for similar cases, checks the account recovery guidance and drafts a reply with the relevant steps. A support specialist can review the wording before replying.</p>
+    </div>
+    <aside>
+      <figure>
+        <figcaption>System workflow</figcaption>
+        <ol>
+          <li><span>New support ticket</span></li>
+          <li><span>Identify the issue</span></li>
+          <li class="branches"><span>Past resolutions</span><span>Help articles</span></li>
+          <li><span>Combine relevant evidence</span></li>
+          <li><span>Draft a reply for review</span></li>
+        </ol>
+      </figure>
+      <h2>System components</h2>
+      <ul class="stack"><li>Ticket history</li><li>Knowledge base search</li><li>AI agents</li><li>Response generation</li></ul>
+    </aside>
+  </div>
+  <a class="next" href="room-booking.html"><small>Next project</small> AI Conference Room Booking Agent →</a>
+</main>
+<footer><div class="wrap">
+  <h2>Let’s talk<span>.</span></h2>
+  <div class="actions">
+    <a class="pill" href="mailto:harshkulkarni78@gmail.com?subject=AI%20Ticket%20Reply%20Agent">Email me <span>↗</span></a>
+    <a class="pill" href="https://wa.me/919175967177?text=Hi%20Harshvardhan%2C%20I%E2%80%99d%20like%20to%20discuss%20the%20AI%20Ticket%20Reply%20Agent.">WhatsApp <span>↗</span></a>
+  </div>
+</div></footer>
+</body>
+</html>

@@ -10,7 +10,7 @@ I build tools that help teams find answers in company documents, respond to supp
 
 **Software Engineer at ITOTCloud Systems Pvt. Ltd.** · July 2025 to present
 
-I work with clients and internal teams to turn routine tasks into automated workflows. Explore [three deployed projects and a sales agent concept](https://harshvardhankulkarni.github.io/harshvardhankulkarni/#projects).
+I work with clients and internal teams to turn routine tasks into automated workflows. Explore [three deployed systems, two public projects and a sales agent concept](https://harshvardhankulkarni.github.io/harshvardhankulkarni/#projects).
 
 - **Room booking.** I connected an AI agent to a Model Context Protocol (MCP) server so users can check availability and reserve rooms with their own credentials.
 - **Customer support.** I deployed a workflow that searches resolved tickets and help articles before drafting a reply for a new issue.
@@ -41,4 +41,4 @@ I’m exploring how agents can use business APIs with individual user permission
 - **MCA** · D. Y. Patil Agriculture and Technical University, Kolhapur · 2024 to 2026
 - **BCA** · Bharati Vidyapeeth (Deemed to be University), Karad · 2021 to 2024
 
-[View my work](https://harshvardhankulkarni.github.io/harshvardhankulkarni/#projects) · [Download my résumé (PDF)](https://harshvardhankulkarni.github.io/harshvardhankulkarni/portfolio/Harshvardhan-Kulkarni.pdf)
+[View my work](https://harshvardhankulkarni.github.io/harshvardhankulkarni/#projects) · [Email me](mailto:harshkulkarni78@gmail.com) · [WhatsApp](https://wa.me/919175967177)

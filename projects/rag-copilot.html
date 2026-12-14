@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Multi-Document RAG Copilot | Harshvardhan Kulkarni</title>
+  <meta name="description" content="Ask a question across 16 books and follow citations back to the supporting passages. The search combines exact words with meaning.">
+  <link rel="canonical" href="https://harshvardhankulkarni.github.io/harshvardhankulkarni/projects/rag-copilot.html">
+  <link rel="icon" href="../favicon.svg">
+  <link rel="stylesheet" href="../portfolio/styles.css">
+  <script defer src="../portfolio/portfolio.js"></script>
+</head>
+<body class="case">
+<header class="wrap">
+  <a class="logo" href="../index.html" aria-label="Harshvardhan Kulkarni home">HK<span>.</span></a>
+  <div class="tools">
+    <button hidden id="theme" aria-label="Toggle dark mode" aria-pressed="false">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 13A9 9 0 1 1 11 3a8 8 0 0 0 10 10Z"/></svg>
+    </button>
+    <a class="pill" href="../index.html#projects">← All projects</a>
+  </div>
+</header>
+<main class="wrap">
+  <div class="case-body">
+    <div>
+      <div class="status">Public code · Document search</div>
+      <h1>Multi-Document RAG Copilot<span>.</span></h1>
+      <p class="lead">Ask a question across 16 books and follow citations back to the supporting passages. The search combines exact words with meaning.</p>
+      <a class="more" href="https://github.com/harshvardhankulkarni/multi-document-rag-copilot">View source on GitHub ↗</a>
+      <h2>Why I built it</h2>
+      <p>A reader may remember a phrase exactly or only remember the idea behind it. I built a search assistant that handles both kinds of question and gives readers source references they can check.</p>
+      <h2>How it works</h2>
+      <p>The system splits public-domain books into passages and creates local embeddings with MiniLM. It runs BM25 keyword search alongside vector search in ChromaDB. Reciprocal rank fusion combines the two result lists. The language model uses the selected passages to answer with citations.</p>
+      <h2>Example scenario</h2>
+      <p>A reader asks how a character’s motivation changes over a story. Keyword search finds the name, while vector search finds related descriptions. The reader can check the cited passages. I use RAGAS to evaluate whether answers stay faithful to the evidence and address the question.</p>
+    </div>
+    <aside>
+      <figure>
+        <figcaption>System workflow</figcaption>
+        <ol>
+          <li><span>Question in Streamlit</span></li>
+          <li class="branches"><span>BM25 keyword search</span><span>ChromaDB vector search</span></li>
+          <li><span>Merge ranked passages</span></li>
+          <li><span>Generate a cited answer</span></li>
+          <li><span>Evaluate faithfulness and relevance</span></li>
+        </ol>
+      </figure>
+      <h2>Technology stack</h2>
+      <ul class="stack"><li>Python</li><li>Streamlit</li><li>MiniLM</li><li>ChromaDB</li><li>BM25</li><li>RAGAS</li></ul>
+    </aside>
+  </div>
+  <a class="next" href="sales-agent.html"><small>Next project</small> AI Sales Agent →</a>
+</main>
+<footer><div class="wrap">
+  <h2>Let’s talk<span>.</span></h2>
+  <div class="actions">
+    <a class="pill" href="mailto:harshkulkarni78@gmail.com?subject=Multi-Document%20RAG%20Copilot">Email me <span>↗</span></a>
+    <a class="pill" href="https://wa.me/919175967177?text=Hi%20Harshvardhan%2C%20I%E2%80%99d%20like%20to%20discuss%20the%20Multi-Document%20RAG%20Copilot.">WhatsApp <span>↗</span></a>
+  </div>
+</div></footer>
+</body>
+</html>

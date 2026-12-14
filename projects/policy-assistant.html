@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Organizational Policy &amp; Knowledge Assistant | Harshvardhan Kulkarni</title>
+  <meta name="description" content="Employees can ask about policies, processes and projects. The assistant uses only information available to their role.">
+  <link rel="canonical" href="https://harshvardhankulkarni.github.io/harshvardhankulkarni/projects/policy-assistant.html">
+  <link rel="icon" href="../favicon.svg">
+  <link rel="stylesheet" href="../portfolio/styles.css">
+  <script defer src="../portfolio/portfolio.js"></script>
+</head>
+<body class="case">
+<header class="wrap">
+  <a class="logo" href="../index.html" aria-label="Harshvardhan Kulkarni home">HK<span>.</span></a>
+  <div class="tools">
+    <button hidden id="theme" aria-label="Toggle dark mode" aria-pressed="false">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 13A9 9 0 1 1 11 3a8 8 0 0 0 10 10Z"/></svg>
+    </button>
+    <a class="pill" href="../index.html#projects">← All projects</a>
+  </div>
+</header>
+<main class="wrap">
+  <div class="case-body">
+    <div>
+      <div class="status">Deployed · Internal search</div>
+      <h1>Organizational Policy &amp; Knowledge Assistant<span>.</span></h1>
+      <p class="lead">Employees can ask about policies, processes and projects. The assistant uses only information available to their role.</p>
+
+      <h2>Why I built it</h2>
+      <p>People often know what they need to ask but have no idea which internal document holds the answer. I built a single place to ask questions while keeping the existing boundaries around employee and project information.</p>
+      <h2>How it works</h2>
+      <p>I coordinated agents that check the employee’s profile and role before retrieving documents. The assistant uses retrieval-augmented generation (RAG) to write its answer from the permitted passages. The role check happens before the model receives that context.</p>
+      <h2>Example scenario</h2>
+      <p>An employee asks how to request access to a project. The assistant can draw on onboarding guidance available to that employee. Restricted project records stay outside the material supplied to the model.</p>
+    </div>
+    <aside>
+      <figure>
+        <figcaption>System workflow</figcaption>
+        <ol>
+          <li><span>Employee question</span></li>
+          <li><span>Check profile and role</span></li>
+          <li><span>Limit the search to permitted sources</span></li>
+          <li class="branches"><span>Policies and processes</span><span>Project documents</span></li>
+          <li><span>Answer from permitted passages</span></li>
+        </ol>
+      </figure>
+      <h2>System components</h2>
+      <ul class="stack"><li>Role-based access</li><li>Agent orchestration</li><li>Document retrieval</li><li>RAG</li></ul>
+    </aside>
+  </div>
+  <a class="next" href="travel-planner.html"><small>Next project</small> Multi-Agent Travel Planner →</a>
+</main>
+<footer><div class="wrap">
+  <h2>Let’s talk<span>.</span></h2>
+  <div class="actions">
+    <a class="pill" href="mailto:harshkulkarni78@gmail.com?subject=Organizational%20Policy%20%26%20Knowledge%20Assistant">Email me <span>↗</span></a>
+    <a class="pill" href="https://wa.me/919175967177?text=Hi%20Harshvardhan%2C%20I%E2%80%99d%20like%20to%20discuss%20the%20Organizational%20Policy%20%26%20Knowledge%20Assistant.">WhatsApp <span>↗</span></a>
+  </div>
+</div></footer>
+</body>
+</html>

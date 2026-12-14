@@ -66,16 +66,16 @@ h2 {font-size:clamp(36px,3.65vw,60px); letter-spacing:-.045em; line-height:1.12;
 .filters button {padding:9px 17px; border-radius:50px}
 .filters [aria-pressed=true] {background:var(--ink); color:var(--paper)}
 .sr-only {position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%)}
-.grid {display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:22px}
-article {display:flex; flex-direction:column}
+.grid {display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:34px 26px}
+article {position:relative; display:flex; flex-direction:column}
 .policy {background:repeating-linear-gradient(120deg,transparent 0 14px,#92512c14 14px 15px),#e0d6ca}
 article small {margin:18px 0 10px; font-size:13px; color:var(--accent)}
-article details {margin-top:auto; border-top:1px solid var(--line)}
-summary {display:flex; justify-content:space-between; align-items:center; padding:12px 0; font-size:15px; font-weight:750; cursor:pointer; list-style:none}
-summary::-webkit-details-marker {display:none}
-summary:after {content:"+"; font-size:20px; color:var(--accent)}
-[open] summary:after {content:"−"}
-details p {font-size:15px}
+article h3 a::after {content:""; position:absolute; inset:0; z-index:1; border-radius:16px}
+article h3 a:focus-visible::after {outline:3px solid var(--accent); outline-offset:5px}
+.read {display:flex; justify-content:space-between; align-items:center; border-top:1px solid var(--line); margin-top:auto; padding:12px 0; color:var(--accent); font-weight:750}
+.read span {font:22px Arial; transition:transform .18s}
+.visual {aspect-ratio:320/166}
+.visual svg {height:100%}
 .repositories {display:flex; flex-wrap:wrap; align-items:center; gap:16px 32px; margin-top:28px; padding-top:26px; border-top:1px solid var(--line)}
 .repositories a {font-weight:700; font-size:15px; color:var(--accent)}
 .repositories a:hover {text-decoration:underline}
@@ -100,7 +100,38 @@ li::marker {color:var(--copper)}
 footer {background:#19252c; color:#f5f0e9; padding:68px 0; border-top:1px solid var(--line)}
 footer p {margin-top:16px; color:#e0d6ca}
 footer .pill {background:#e8bd97; color:#19252c}
-footer .actions {gap:28px; flex-wrap:wrap}
+footer .actions {gap:16px 24px; flex-wrap:wrap}
+.address {display:inline-block; margin-top:20px}
+footer .pill:hover {background:#f5f0e9; color:#19252c}
+.case header {border-bottom:1px solid var(--line)}
+.case-body {display:grid; grid-template-columns:1.25fr 1fr; gap:7%; padding:60px 0}
+.case h1 {font-size:clamp(38px,4.5vw,76px); line-height:1.08; text-wrap:balance; overflow-wrap:anywhere}
+.case-body h2 {font-size:clamp(23px,2vw,30px); margin:34px 0 14px; letter-spacing:-.035em}
+.case-body p {color:var(--text); font-size:clamp(16px,1.3vw,19px); line-height:1.7}
+.case-body .lead {font-size:clamp(18px,1.5vw,23px); color:var(--ink); line-height:1.5}
+.case figure {margin:0; padding:30px; border-radius:20px; background:radial-gradient(#f5f0e920 1px,transparent 1px) 0 0/17px 17px,#19252c; border:1px solid #625c55; color:#f5f0e9}
+.case figcaption {font-size:20px; font-weight:800; text-align:center; margin-bottom:24px}
+.case ol {list-style:none; margin:0; padding:0}
+.case ol li {font-size:15px; color:inherit; text-align:center; font-weight:700}
+.case ol span {display:block; padding:12px; border:1px solid #625c55; background:#26363f; border-radius:10px}
+.case ol li:first-child span,.case ol li:last-child span {background:#e8bd97; color:#19252c; border-color:transparent}
+.case ol li+li::before {content:"↓"; display:block; color:#e8bd97; font:22px/32px Arial}
+.branches {display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:0 8px}
+.branches::before {grid-column:1/-1}
+.case ol .branches span {display:grid; place-items:center; padding:10px 6px; border-color:#c47745}
+.branches span:nth-of-type(n+3) {margin-top:8px}
+.stack {padding:0; list-style:none; display:flex; gap:8px; flex-wrap:wrap}
+.stack li {border:1px solid var(--line); border-radius:28px; padding:6px 12px; font-size:14px; color:var(--ink)}
+.next {display:block; border-top:1px solid var(--line); padding:32px 0; font-size:clamp(20px,2vw,32px); font-weight:750}
+.next small {display:block; color:var(--accent); margin-bottom:6px}
+@media(max-width:900px) {
+  .case-body {grid-template-columns:minmax(0,1fr); gap:32px; padding:34px 0}
+  .case figure {padding:20px 14px}
+  .case header {height:76px; align-items:center; padding:0}
+  .case h1 {font-size:clamp(32px,8vw,54px)}
+  .case ol li {font-size:14px}
+  .heading {flex-wrap:wrap}
+}
 @media(hover:hover) {
   a:not(.pill):hover {color:var(--accent)}
   #theme:hover,.filters button:not([aria-pressed=true]):hover {background:var(--line)}
@@ -108,20 +139,20 @@ footer .actions {gap:28px; flex-wrap:wrap}
   .primary:hover {background:var(--ink); color:var(--paper)}
   footer a:not(.pill):hover {color:#e8bd97}
   article:hover svg {transform:scale(1.045)}
-  summary:hover {color:var(--accent)}
+  article:hover .read span {transform:translateX(-5px)}
   .pill:hover span {transform:translate(2px,-2px)}
   .primary:hover span {transform:translateY(3px)}
 }
 .pill:active,button:active {transform:scale(.97)}
 @media(prefers-reduced-motion:no-preference) {
   @keyframes appear {from{opacity:0;transform:translateY(6px)}}
-  .grid:has([hidden]) article,details[open] p {animation:appear .22s ease-out}
+  .grid:has([hidden]) article {animation:appear .22s ease-out}
 }
 @media(prefers-reduced-motion:reduce) {
   html {scroll-behavior:auto}
   * {transition:none!important}
 }
-@media(max-width:1150px) { .grid {grid-template-columns:repeat(2,minmax(0,1fr))} }
+@media(max-width:960px) { .grid {grid-template-columns:repeat(2,minmax(0,1fr))} }
 @media(max-width:1000px) {
   .wrap {width:90%}
   .grid {gap:18px}
@@ -159,31 +190,11 @@ footer .actions {gap:28px; flex-wrap:wrap}
   .meta span {padding-left:9px}
 }
 @media print {
-  @page {size:A4; margin:14mm 16mm}
-  :root,:root.dark {--paper:white; --ink:#19252c; --text:#19252c; --accent:#92512c}
   * {animation:none!important}
-  body {font-size:10pt; line-height:1.45}
-  .wrap {width:auto}
-  header,.landscape,.actions,.filters,.more,.visual,.repositories,details,article small,h3 span,h2 span,h1 span,.status,.meta svg,.now,footer {display:none}
-  .hero {position:static; isolation:auto; overflow:visible}
-  .hero,.grid,.split,.grid article[hidden] {display:block!important; max-width:none}
-  .hero .wrap {padding:0}
-  h1 {font-size:26pt; margin:0 0 5pt; letter-spacing:-.04em}
-  h1 br {display:none}
-  h1 span {display:none}
-  h1 .surname {display:inline; color:inherit}
-  .hero p,.split p,.split li {font-size:10pt; max-width:none; margin:3pt 0}
-  .meta {margin:6pt 0; font-size:9pt; gap:10pt}
-  .meta a {font-size:0}
-  .meta a:after {content:attr(href); font-size:9pt}
-  .block,#projects {padding:9pt 0; border-top:1px solid #e0d6ca}
-  h2 {font-size:15pt; color:#92512c}
-  .heading {margin:0}
-  .split h3,article h3 {font-size:11pt; margin:6pt 0 2pt}
-  article h3 {min-height:0}
-  article[data-area="Concept"] h3:after {content:" (concept)"}
-  article p {margin:0}
-  small {font-size:9pt; color:#625c55}
-  ul {margin-top:5pt}
-  #about>div>p:first-child {display:none}
+  header,.landscape,.actions,.filters,.read,.visual,footer,.next {display:none}
+  .hero,.grid,.split,.case-body,.grid article[hidden] {display:block!important}
+  .block,.case-body,.hero .wrap {padding:12px 0}
+  h1,.case h1 {font-size:28pt}
+  article,.case figure {break-inside:avoid}
+  .case figure,.case ol span {color:#19252c; background:white}
 }

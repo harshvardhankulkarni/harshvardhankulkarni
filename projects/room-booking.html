@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI Conference Room Booking Agent | Harshvardhan Kulkarni</title>
+  <meta name="description" content="Staff and clients can ask which rooms are free and reserve one in the same conversation, using their own accounts.">
+  <link rel="canonical" href="https://harshvardhankulkarni.github.io/harshvardhankulkarni/projects/room-booking.html">
+  <link rel="icon" href="../favicon.svg">
+  <link rel="stylesheet" href="../portfolio/styles.css">
+  <script defer src="../portfolio/portfolio.js"></script>
+</head>
+<body class="case">
+<header class="wrap">
+  <a class="logo" href="../index.html" aria-label="Harshvardhan Kulkarni home">HK<span>.</span></a>
+  <div class="tools">
+    <button hidden id="theme" aria-label="Toggle dark mode" aria-pressed="false">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 13A9 9 0 1 1 11 3a8 8 0 0 0 10 10Z"/></svg>
+    </button>
+    <a class="pill" href="../index.html#projects">← All projects</a>
+  </div>
+</header>
+<main class="wrap">
+  <div class="case-body">
+    <div>
+      <div class="status">Deployed · Workplace tools</div>
+      <h1>AI Conference Room Booking Agent<span>.</span></h1>
+      <p class="lead">Staff and clients can ask which rooms are free and reserve one in the same conversation, using their own accounts.</p>
+
+      <h2>Why I built it</h2>
+      <p>Booking a room meant opening a separate system to check availability and then entering the reservation. I wanted people to do both in conversation while keeping the booking tied to the right person.</p>
+      <h2>How it works</h2>
+      <p>I connected the agent to the booking system through a Model Context Protocol (MCP) server. Each user signs in individually. The agent interprets the request and calls separate tools for checking availability and creating a reservation.</p>
+      <h2>Example scenario</h2>
+      <p>A colleague asks for a room at 3 p.m. The agent checks the calendar. Once the colleague chooses a room, the booking tool submits the reservation under that person’s identity. The booking system supplies the result.</p>
+    </div>
+    <aside>
+      <figure>
+        <figcaption>System workflow</figcaption>
+        <ol>
+          <li><span>Room request</span></li>
+          <li><span>Authenticated MCP connection</span></li>
+          <li><span>Check room availability</span></li>
+          <li><span>Reserve the chosen room</span></li>
+          <li><span>Return the booking result</span></li>
+        </ol>
+      </figure>
+      <h2>System components</h2>
+      <ul class="stack"><li>MCP server</li><li>Tool calling</li><li>Per-user authentication</li><li>Booking system integration</li></ul>
+    </aside>
+  </div>
+  <a class="next" href="policy-assistant.html"><small>Next project</small> Organizational Policy &amp; Knowledge Assistant →</a>
+</main>
+<footer><div class="wrap">
+  <h2>Let’s talk<span>.</span></h2>
+  <div class="actions">
+    <a class="pill" href="mailto:harshkulkarni78@gmail.com?subject=AI%20Conference%20Room%20Booking%20Agent">Email me <span>↗</span></a>
+    <a class="pill" href="https://wa.me/919175967177?text=Hi%20Harshvardhan%2C%20I%E2%80%99d%20like%20to%20discuss%20the%20AI%20Conference%20Room%20Booking%20Agent.">WhatsApp <span>↗</span></a>
+  </div>
+</div></footer>
+</body>
+</html>

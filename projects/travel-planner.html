@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Multi-Agent Travel Planner | Harshvardhan Kulkarni</title>
+  <meta name="description" content="Four specialist agents build one itinerary. Budget and timing checks flag plans that cost too much or put you in two places at once.">
+  <link rel="canonical" href="https://harshvardhankulkarni.github.io/harshvardhankulkarni/projects/travel-planner.html">
+  <link rel="icon" href="../favicon.svg">
+  <link rel="stylesheet" href="../portfolio/styles.css">
+  <script defer src="../portfolio/portfolio.js"></script>
+</head>
+<body class="case">
+<header class="wrap">
+  <a class="logo" href="../index.html" aria-label="Harshvardhan Kulkarni home">HK<span>.</span></a>
+  <div class="tools">
+    <button hidden id="theme" aria-label="Toggle dark mode" aria-pressed="false">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 13A9 9 0 1 1 11 3a8 8 0 0 0 10 10Z"/></svg>
+    </button>
+    <a class="pill" href="../index.html#projects">← All projects</a>
+  </div>
+</header>
+<main class="wrap">
+  <div class="case-body">
+    <div>
+      <div class="status">Public code · Travel planning</div>
+      <h1>Multi-Agent Travel Planner<span>.</span></h1>
+      <p class="lead">Four specialist agents build one itinerary. Budget and timing checks flag plans that cost too much or put you in two places at once.</p>
+      <a class="more" href="https://github.com/harshvardhankulkarni/Multi-Agent-Travel-Planner">View source on GitHub ↗</a>
+      <h2>Why I built it</h2>
+      <p>A hotel can fit the budget and still be too far from the first activity. I built a planner that checks how transport, accommodation and activities fit together, then lets the traveller revise the plan in chat.</p>
+      <h2>How it works</h2>
+      <p>The planner asks for missing details one at a time. A coordinator gathers shared information and runs four specialist agents in parallel. Code checks spending, travel time and overlapping activities. If a check fails, the responsible agent gets one chance to revise its part.</p>
+      <h2>Example scenario</h2>
+      <p>For a weekend in Goa, the activity agent might propose a morning tour before the train arrives. The checker flags that conflict so the agent can move the tour. The itinerary labels price estimates and makes no reservations.</p>
+    </div>
+    <aside>
+      <figure>
+        <figcaption>System workflow</figcaption>
+        <ol>
+          <li><span>Trip preferences and budget</span></li>
+          <li><span>Collect missing details</span></li>
+          <li class="branches"><span>Transport</span><span>Stays</span><span>Activities</span><span>Local advice</span></li>
+          <li><span>Check timing, routes and cost</span></li>
+          <li><span>Return an editable itinerary</span></li>
+        </ol>
+      </figure>
+      <h2>Technology stack</h2>
+      <ul class="stack"><li>Python</li><li>FastAPI</li><li>Pydantic</li><li>LangGraph</li><li>Docker</li><li>Zoho Catalyst AppSail</li></ul>
+    </aside>
+  </div>
+  <a class="next" href="rag-copilot.html"><small>Next project</small> Multi-Document RAG Copilot →</a>
+</main>
+<footer><div class="wrap">
+  <h2>Let’s talk<span>.</span></h2>
+  <div class="actions">
+    <a class="pill" href="mailto:harshkulkarni78@gmail.com?subject=Multi-Agent%20Travel%20Planner">Email me <span>↗</span></a>
+    <a class="pill" href="https://wa.me/919175967177?text=Hi%20Harshvardhan%2C%20I%E2%80%99d%20like%20to%20discuss%20the%20Multi-Agent%20Travel%20Planner.">WhatsApp <span>↗</span></a>
+  </div>
+</div></footer>
+</body>
+</html>
